@@ -1,0 +1,2 @@
+const device=(id,alt='')=>'<div class="frame"><img src="assets/'+id+'.png" alt="'+alt+'"></div>';
+const tile=id=>'<i aria-hidden="true" class="tile '+id+'"><svg viewBox="0 0 64 64" fill="white">'+(id==='photo'?'<rect x="4" y="8" width="56" height="48" rx="10"/><circle fill="#428bff" cx="21" cy="23" r="6"/><path fill="#2472ff" d="M10 48l13-14q2-2 5 1l4 4 11-14q2-2 4 1l7 9v11q0 4-4 4H14Q10 50 10 48Z"/>':'<path d="M12 9Q12 4 18 4H39L53 18V55Q53 60 48 60H18Q12 60 12 55Z"/><path fill="#ffc4c7" d="M39 4V15Q39 19 43 19H53Z"/>')+'</svg></i>';

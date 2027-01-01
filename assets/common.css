@@ -1,0 +1,6 @@
+@font-face{font-family:P;src:url(fonts/Pretendard.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:J;src:url(fonts/Jua.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#142953;font:500 18px/1.6 P,'Malgun Gothic',sans-serif;word-break:keep-all;letter-spacing:-.028em}h1,h2,h3,p{margin:0}button,a{font:inherit;letter-spacing:inherit;cursor:pointer;color:inherit;text-decoration:none}button{border:0}img{display:block;max-width:100%}a:focus-visible,button:focus-visible{outline:4px solid #ffbd26;outline-offset:4px}
+:root{--blue:#2458e5;--muted:#516582}
+.logo{display:flex;align-items:center;gap:10px;font:28px J}.logo img{width:38px;border-radius:12px}
+.phone{background:#132243;border:2px solid #8192ae;border-radius:14% / 7%;padding:2.6%;box-shadow:0 32px 66px -20px #17397555,0 4px 10px #17214622,inset 0 0 0 2px #071833;overflow:hidden}.phone img{border-radius:12% / 5.7%;width:100%}

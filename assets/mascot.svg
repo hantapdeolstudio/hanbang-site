@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<defs><linearGradient id="sheet" x2=".3" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#e4efff"/></linearGradient><linearGradient id="mint" x2="0" y2="1"><stop stop-color="#47e6bb"/><stop offset="1" stop-color="#00b892"/></linearGradient></defs>
+<g fill="#ffda61"><path d="M58 108Q62 79 87 78Q60 75 58 48Q55 76 29 78Q56 82 58 108M320 63Q323 44 339 42Q322 41 320 22Q317 41 301 42Q319 45 320 63"/></g>
+<g transform="rotate(-10 190 180)"><rect x="94" y="58" width="213" height="250" rx="35" fill="#0c2f99" opacity=".17"/><rect x="87" y="43" width="213" height="250" rx="35" fill="#b4ceff"/><rect x="87" y="35" width="213" height="250" rx="35" fill="url(#sheet)"/>
+<g stroke-linecap="round" stroke-width="13"><path stroke="#759ff8" d="M126 81h71"/><path stroke="#c2d8ff" d="M126 111h130M126 140h95"/></g>
+<g fill="#162d61"><ellipse cx="150" cy="191" rx="9" ry="13"/><ellipse cx="233" cy="191" rx="9" ry="13"/></g><path d="M175 206q17 25 34 0" fill="none" stroke="#162d61" stroke-width="8" stroke-linecap="round"/><g fill="#ffacb6"><ellipse cx="130" cy="211" rx="15" ry="9"/><ellipse cx="253" cy="211" rx="15" ry="9"/></g></g>
+<circle cx="298" cy="264" r="62" fill="#0b397d" opacity=".22"/><circle cx="298" cy="255" r="62" fill="url(#mint)"/><path d="M269 254l20 20 39-42" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="13" fill="none"/>
+<path fill="white" d="M63 300Q65 279 85 277Q64 275 63 254Q59 275 40 277Q61 280 63 300"/></svg>
